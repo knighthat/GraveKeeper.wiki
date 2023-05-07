@@ -27,6 +27,18 @@ Syntax:
 
 ---
 
+# HELP
+
+> Shows command's usage, permission(s), and description
+
+**Usage:** ```/grave help [page]```<br>
+
+<p align="center"> 
+    <img src="https://i.ibb.co/K5KfJCs/Help-Command.gif" alt="Help-Command" border="0">
+</p>
+
+---
+
 # LIST
 
 > Allows you to see a list of Grave IDs of yourself or other players
@@ -87,4 +99,20 @@ Syntax:
 
 <p align="center">
     <img src="https://i.ibb.co/PrH0w73/Reset-Command.gif" alt="Reset-Command" border="0">
+</p>
+
+---
+
+# TELEPORT
+
+> Teleport to a "grave"
+
+**Usage**: ```/grave teleport <id> [player]```<br>
+***Permissions:***
+
+* ```grave.command.teleport.self```
+* ```grave.command.teleport.players```
+
+<p align="center">
+    <img src="https://i.ibb.co/CJx60vB/Teleport-Command.gif" alt="Teleport-Command" border="0">
 </p>
